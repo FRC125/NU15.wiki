@@ -11,7 +11,7 @@ There are two different intakes on the robot:
 ## Ground Intake
 * Two mini cims
 * Two cylinders
-* maybe a limit switch or sensor to detect if the bins is already in
+* maybe a limit switch or sensor to detect if the bins are already in
 
 ## Human Intake
 * Two motors/maybe mini cims
