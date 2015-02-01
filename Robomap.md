@@ -9,7 +9,7 @@
 *mechanically linked together
 
 ##Human Intake
-* 2 talons
+* 1 talons
 
 ##Floor Intake
 * 2 talons
