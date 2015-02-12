@@ -1,14 +1,17 @@
-Motor Controller : PWM Port : PDP Port \\
-New Talon 1      : 5        : 10 \\
-New Talon 2      : 5        : 11 \\
-New Victor       : 6        : 12 \\
-Talon 2          : 6        : 
-Talon 1          : 6        : 
+### Motor Controller : PWM Port : PDP Port
 
-DL1 (Victor)     : 4        : 13
-DL2 (Victor)     : 4        : 14
-DR1 (Victor)     : 3        : 15
-DR2 (Victor)     : 3        : 0
-DM  (Victor)     : 2        : 1
-W1  (Victor)     : 1        : 2
-W2  (Victor)     : 0        : 3
+**Left Panel**
+* E1 (Talon Srx)     : 5        : 10
+* E2 (Talon Srx)     : 5        : 11
+* I2 (Victor Sp)        : 0        : 12
+* Open (Talon Sr)    : 6        : 
+* Open (Talon Sr)    : 6        : 
+
+**Right Panel**
+* DL1 (Victor Sp)    : 4        : 13
+* DL2 (Victor Sp)    : 4        : 14
+* DR1 (Victor Sp)    : 3        : 15
+* DR2 (Victor Sp)    : 3        : 0
+* DM  (Victor Sp)    : 2        : 1
+* W1  (Victor Sp)    : 1        : 2
+* I1  (Victor Sp)    : 0        : 3
