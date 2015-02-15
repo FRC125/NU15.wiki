@@ -1,9 +1,9 @@
 ### Motor Controller : PWM Port : PDP Port
 
 **Left Panel**
-* Elevator 1 (Talon Srx)     : 5        : 10
-* Elevator 2 (Talon Srx)     : 5        : 11
-* Intake 2 (Victor Sp)        : 0        : 12
+* Elevator 1 (Talon Srx)     : 5        : 12
+* Elevator 2 (Talon Srx)     : 5        : 10
+* Intake 2 (Victor Sp)        : 0        : 11
 * Open (Talon Sr)    : 6        : 
 * Open (Talon Sr)    : 6        : 
 
